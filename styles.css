@@ -173,6 +173,17 @@ em {
   gap: 14px;
 }
 
+.tool-link {
+  font-size: 14px;
+  color: var(--muted);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.tool-link:hover {
+  color: var(--ink);
+}
+
 .lang {
   display: inline-flex;
   border: 1px solid var(--line);
