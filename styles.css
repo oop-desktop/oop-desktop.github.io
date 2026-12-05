@@ -2055,7 +2055,7 @@ td {
   }
 }
 
-/* ---- New in 0.0.155 (#next showcase) ------------------------------------- */
+/* ---- New in 0.0.168 (#next showcase) ------------------------------------- */
 #next {
   /* Report series colours, --c1 mirrors the app's report-1 (its primary colour). */
   --c1: var(--accent);
