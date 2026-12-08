@@ -173,17 +173,6 @@ em {
   gap: 14px;
 }
 
-.tool-link {
-  font-size: 14px;
-  color: var(--muted);
-  text-decoration: none;
-  white-space: nowrap;
-}
-
-.tool-link:hover {
-  color: var(--ink);
-}
-
 .lang {
   display: inline-flex;
   border: 1px solid var(--line);
@@ -783,10 +772,6 @@ html[data-lang="ko"] h2 {
   margin-top: 32px;
 }
 
-.install-blog {
-  margin-top: 18px;
-}
-
 .after {
   margin-top: 40px;
 }
@@ -961,11 +946,6 @@ td {
 .foot p {
   margin: 0;
   max-width: 720px;
-}
-
-.foot-maker a,
-.foot-links a {
-  color: inherit;
 }
 
 .foot-links {
@@ -2071,7 +2051,7 @@ td {
   }
 }
 
-/* ---- New in 0.0.168 (#next showcase) ------------------------------------- */
+/* ---- New in 0.0.155 (#next showcase) ------------------------------------- */
 #next {
   /* Report series colours, --c1 mirrors the app's report-1 (its primary colour). */
   --c1: var(--accent);
